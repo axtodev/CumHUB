@@ -1,0 +1,29 @@
+hotbar:
+  items:
+    selector:
+      slot: 0
+      material: COMPASS
+      data: 0
+      amount: 1
+      name: "&e&lSelettore Server"
+      lore:
+        - "&7Clicca per aprire"
+      actions:
+        - "[MENU] selector"
+    
+    hideplayers:
+      slot: 8
+      material: INK_SACK
+      data: 10
+      amount: 1
+      name: "&a&lGiocatori Visibili"
+      lore:
+        - "&7Clicca per nascondere"
+      actions:
+        - "[COMMAND] hideplayers"
+      hidden-name: "&c&lGiocatori Nascosti"
+      hidden-material: INK_SACK
+      hidden-data: 8
+      hidden-lore:
+        - "&7Clicca per mostrare"
+

@@ -1,0 +1,26 @@
+name: CumHUB
+version: '1.0'
+main: dev.axto.cumhub.CumHUB
+author: axtodev
+api-version: 1.13
+softdepend: [PlaceholderAPI, Vault]
+
+commands:
+  hub:
+    description: Main hub command
+  setspawn:
+    description: Set spawn location
+  fly:
+    description: Toggle fly mode
+  hideplayers:
+    description: Hide players
+  queue:
+    description: Queue system
+  timer:
+    description: Timer system
+  parkour:
+    description: Parkour system
+  parkouradmin:
+    description: Parkour admin commands
+    aliases: [pa, pkadmin]
+

@@ -1,0 +1,50 @@
+title: "&e&lSelettore Server"
+size: 27
+update-ticks: 20
+
+items:
+  practice:
+    slot: 11
+    material: DIAMOND_SWORD
+    data: 0
+    amount: 1
+    name: "&e&lPractice"
+    lore:
+      - "&7Combatti in 1v1"
+      - ""
+      - "&fOnline: &e%bungee_Practice%"
+      - ""
+      - "&eClicca per connetterti!"
+    actions:
+      - "[SERVER] Practice"
+  
+  kitpvp:
+    slot: 13
+    material: IRON_SWORD
+    data: 0
+    amount: 1
+    name: "&e&lKitPvP"
+    lore:
+      - "&7Combatti in arena"
+      - ""
+      - "&fOnline: &e%bungee_KitPvP%"
+      - ""
+      - "&eClicca per connetterti!"
+    actions:
+      - "[SERVER] KitPvP"
+  
+  survival:
+    slot: 15
+    material: GRASS
+    data: 0
+    amount: 1
+    name: "&e&lSurvival"
+    lore:
+      - "&7Sopravvivi e costruisci"
+      - ""
+      - "&fOnline: &e%bungee_Survival%"
+      - ""
+      - "&eClicca per connetterti!"
+    actions:
+      - "[SERVER] Survival"
+

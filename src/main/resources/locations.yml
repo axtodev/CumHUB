@@ -1,0 +1,12 @@
+locations:
+  spawn: ""
+
+parkours:
+  # Esempio:
+  # main:
+  #   start: "world:100:64:100:0:0"
+  #   end: "world:200:64:200:0:0"
+  #   checkpoints:
+  #     1: "world:120:64:120:0:0"
+  #     2: "world:150:64:150:0:0"
+

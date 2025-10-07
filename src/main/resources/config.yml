@@ -1,0 +1,56 @@
+license: ""
+
+join:
+  slot-on-join: 4
+  private-message:
+    format:
+      - "&e&m-----&6&m-----&e&m----------------------&6&m-----&e&m-----"
+      - ""
+      - "&fBenvenuto &e%name% &fsu &e&lCumHUB"
+      - ""
+      - " &7* &fSito: &ehttps://axto.eu"
+      - " &7* &fStore: &ehttps://store.axto.eu/"
+      - " &7* &fDiscord: &ehttps://discord.axto.eu/"
+      - ""
+      - "&e&m-----&6&m-----&e&m----------------------&6&m-----&e&m-----"
+  public-message:
+    enabled: true
+    format: "&8[&a+&8] %prefix%%name%"
+    permission: "cumhub.public-join-message"
+
+leave:
+  public-message:
+    enabled: true
+    format: "&8[&c-&8] %prefix%%name%"
+    permission: "cumhub.public-leave-message"
+
+chat:
+  enabled: true
+  format: "%prefix%%name%&7: &f%message%"
+  permission: "cumhub.chat"
+  no-permission: "&cNon hai i permessi per parlare qui"
+
+queue:
+  enabled: true
+  status-update: 5
+  use-internal-bungee-placeholders: true
+  servers:
+    - "Lobby"
+    - "Practice"
+    - "KitPvP"
+    - "Survival"
+
+menus:
+  list:
+    - "selector"
+
+settings:
+  block-all-non-pvp-damage: true
+  block-all-pvp-damage: true
+  block-physical-interactions: true
+  block-item-drop: true
+  block-item-pickup: true
+  block-hunger: true
+  hide-rain: true
+  void-world: true
+  starting-slot: 4

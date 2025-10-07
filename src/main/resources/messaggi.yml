@@ -1,0 +1,60 @@
+queue:
+  joined: "&fSei ora in coda per &e%queue%"
+  left: "&fNon sei più in coda"
+  not-found: "&cQuesta coda non è stata trovata"
+  none: "&cNon sei in alcuna coda"
+  status: "&fSei attualmente in posizione &e&l%queue_position%/%queue_total% &fnella coda &e&l%queue_server%"
+  paused: "&fHai &e%paused% &fla coda &e%queue%"
+  info:
+    - "&e&l%queue_server% Coda"
+    - " &fIn pausa: &e%queue_paused%"
+    - " &fIn coda: &e%queue_count%"
+  help:
+    - "&e&lComandi Coda"
+    - " &e/queue join [server] &7- &fPer entrare in una coda"
+    - " &e/queue leave &7- &fPer uscire da una coda"
+
+timer:
+  removed: "&fHai rimosso il timer &e%timer%"
+  removed-all: "&fHai rimosso tutti i timer"
+  not-found: "&cQuesto timer non è stato trovato"
+  paused: "&fHai &e%paused% &fil timer &e%timer%"
+  started:
+    - ""
+    - "&c&l ⚠ &e&l%timer% &fil timer è iniziato!"
+    - ""
+  help:
+    - "&e&lComandi Timer"
+    - " &e/timer add [tempo] [testo] &7- &fAvvia un timer"
+    - " &e/timer pause [parte-testo-timer] &7- &fMetti in pausa un timer specifico"
+    - " &e/timer remove [parte-testo-timer] &7- &fRimuovi un timer specifico"
+    - " &e/timer removeall &7- &fRimuovi tutti i timer"
+
+essentials:
+  reload: "&e&lCumHUB &fricaricato in %time%ms"
+  cooldown: "&cSei ancora in cooldown per altri &l%cooldown%s"
+  spawn-set: "&aSpawn impostato con successo!"
+  spawn-teleport: "&aTeletrasportato allo spawn!"
+  spawn-not-set: "&cLo spawn non è stato ancora impostato!"
+  fly:
+    enabled: "&fVolo &aattivato"
+    disabled: "&fVolo &cdisattivato"
+  hide-players:
+    enabled: "&fOra stai &cnascondendo &ftutti i giocatori"
+    disabled: "&fOra stai &amostrando &ftutti i giocatori"
+
+parkour:
+  placeholders:
+    not-started: "&fNon iniziato"
+    started: "&fTempo: &e%time%"
+  start:
+    - "&aHai iniziato il parkour"
+  checkpoint-set:
+    - "&aHai creato un nuovo checkpoint"
+  checkpoint:
+    - "&aTi sei teletrasportato all'ultimo checkpoint"
+  cancel:
+    - "&aHai annullato il parkour"
+  finish:
+    - "&aHai completato il parkour in %time%!"
+

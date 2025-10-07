@@ -1,0 +1,24 @@
+scoreboard:
+  enabled: true
+  update-ticks: 2
+  title: "&e&lCumHUB &6&l⎜ &fLobby"
+  lines:
+    - "&7&m-------------------"
+    - "&e&l Info Network &7(%bungee_total%)"
+    - "&f  Practice: &e%bungee_Practice%/500"
+    - "&f  KitPvP: &e%bungee_KitPvP%/500"
+    - "&f  Survival: &e%bungee_Survival%/500"
+    - "&f"
+    - "&e&l Parkour &7(Record: %parkour_besttime%)&f<display=!%is_queued%"
+    - "&f  %parkour_time%&f<display=!%is_queued%"
+    - "&f<display=!%is_queued%"
+    - "&e&l Coda &7(%queue_server%)<display=%is_queued%"
+    - "&f  #%queue_position% &fsu &f%queue_total%<display=%is_queued%"
+    - "&f<display=%is_queued%"
+    - "%timer_lines%"
+    - "&f<display=%is_any_timer%"
+    - "&7&oaxto.eu"
+    - "&7&m-------------------"
+  timer:
+    line: "%text%&7: &f%timer%"
+
